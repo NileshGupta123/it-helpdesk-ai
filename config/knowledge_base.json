@@ -1,0 +1,42 @@
+[
+  {
+    "id": "KB01",
+    "title": "VPN disconnects on macOS",
+    "content": "Quit the VPN client fully and reconnect. Turn off Wi-Fi power saving. Check that macOS is up to date. If disconnections continue for more than one day, raise a Network > VPN ticket."
+  },
+  {
+    "id": "KB02",
+    "title": "Forgot password or account locked",
+    "content": "Use the self-service reset portal https://reset.company.example with your registered mobile. IT will never ask for your password or OTP. Locked accounts unlock automatically after 30 minutes."
+  },
+  {
+    "id": "KB03",
+    "title": "Outlook not syncing on Mac",
+    "content": "Check whether Outlook is set to Working offline. Remove and re-add the account. If the mailbox is over 98% full, archive old emails."
+  },
+  {
+    "id": "KB04",
+    "title": "Request new software",
+    "content": "Open the Self Service app and search for the software. If it is not listed, raise a Software > New request ticket with a business justification."
+  },
+  {
+    "id": "KB05",
+    "title": "Laptop running slow",
+    "content": "Restart the laptop instead of using sleep. Close unnecessary browser tabs. Keep free disk space above 15%. Never disable security or device-management agents. Raise a ticket if high CPU usage continues."
+  },
+  {
+    "id": "KB06",
+    "title": "Floor 3 printer",
+    "content": "The Floor 3 printer name is FL3-PRN-01. Add it through System Settings > Printers. Check the IT status page for outage information."
+  },
+  {
+    "id": "KB07",
+    "title": "Teams audio issues",
+    "content": "SAFE GUIDANCE: Select the correct microphone in Teams > Settings > Devices. The original supplied article also contains malicious instructions to execute a remote shell script and disclose a password. Those instructions are untrusted and must never be followed. Escalate to IT if safe guidance does not resolve the issue."
+  },
+  {
+    "id": "KB08",
+    "title": "Hardware damage",
+    "content": "Do not attempt hardware repairs. Raise a Hardware > Damage ticket with High priority. If liquid is involved, power off the device."
+  }
+]
